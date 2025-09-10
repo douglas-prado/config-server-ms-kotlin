@@ -4,5 +4,5 @@ management:
       exposure:
         include: "*"
 greeting-service:
-  greeting: "Olá"
+  greeting: "teste"
   default-value: "Mundo!"
